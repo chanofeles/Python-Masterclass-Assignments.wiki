@@ -35,7 +35,7 @@ Add the following lines to your menu.py
 `
 ###teleport_tool
 teleport = nuke.menu('Nuke').addMenu('Teleporter')
-teleport.addCommand('Teleporter', 'import teleporter_module ;teleporter_module.TeleporterTool()')
+teleport.addCommand('Teleporter', 'import teleporter_module ;teleporter_module.teleporter_tool_panel()')
 `
 
 
