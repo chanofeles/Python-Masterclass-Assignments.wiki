@@ -41,7 +41,7 @@ teleport.addCommand('Teleporter', 'import teleporter_module ;teleporter_module.t
 
 ### USING THE TELEPORTER
 
-**1.** Open Nuke and you shoud now see a new menu called Teleporter.
+**1.** Open Nuke and you should now see a new menu called Teleporter.
 
 ![Step 1](https://github.com/chanofeles/Python-Masterclass-Assignments/blob/master/04_ui/wiki/step_01.gif)
 
@@ -57,7 +57,7 @@ teleport.addCommand('Teleporter', 'import teleporter_module ;teleporter_module.t
 
 ![Step 4](https://github.com/chanofeles/Python-Masterclass-Assignments/blob/master/04_ui/wiki/step_04.gif)
 
-**5.** Due to the current state of the development, you can Edit the name of any bookmarks by first clicking the teleport button and then unlocking the text edit line. Once  you have set the new name do not forget to click bookmark again. 
+**5.** Due to the current state of the development, you can edit the name of any bookmarks by first clicking the teleport button and then unlocking the text edit line. Once you have set the new name, do not forget to click bookmark again. 
 
 
 Remember that you can create as many Bookmarks as you need, it does not cost a penny!
